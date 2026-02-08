@@ -1,0 +1,106 @@
+{
+  "workflow": {
+    "name": "TechBot Research & Documentation Studio",
+    "description": "Orchestrates AI-powered research workflow for discovering, testing, and documenting emerging technologies for YouTube content",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Research Request",
+        "nodeCategory": "input",
+        "position": {
+          "x": 100,
+          "y": 300
+        }
+      },
+      {
+        "id": "research_coordinator",
+        "type": "Agent",
+        "label": "Research Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "69883e4889344c837456bfb4",
+        "agent_name": "Research Coordinator",
+        "position": {
+          "x": 400,
+          "y": 300
+        }
+      },
+      {
+        "id": "tech_discovery_agent",
+        "type": "Agent",
+        "label": "Tech Discovery Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69883dff89344c837456bfb2",
+        "agent_name": "Tech Discovery Agent",
+        "position": {
+          "x": 250,
+          "y": 550
+        }
+      },
+      {
+        "id": "test_analysis_agent",
+        "type": "Agent",
+        "label": "Test Analysis Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69883e0e4468b1346d159058",
+        "agent_name": "Test Analysis Agent",
+        "position": {
+          "x": 500,
+          "y": 550
+        }
+      },
+      {
+        "id": "documentation_generator",
+        "type": "Agent",
+        "label": "Documentation Generator",
+        "nodeCategory": "agent",
+        "agent_id": "69883e2d89344c837456bfb3",
+        "agent_name": "Documentation Generator",
+        "position": {
+          "x": 750,
+          "y": 550
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Research Results",
+        "nodeCategory": "end",
+        "position": {
+          "x": 500,
+          "y": 800
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "research_coordinator"
+      },
+      {
+        "source": "research_coordinator",
+        "target": "tech_discovery_agent"
+      },
+      {
+        "source": "research_coordinator",
+        "target": "test_analysis_agent"
+      },
+      {
+        "source": "research_coordinator",
+        "target": "documentation_generator"
+      },
+      {
+        "source": "tech_discovery_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "test_analysis_agent",
+        "target": "output_node"
+      },
+      {
+        "source": "documentation_generator",
+        "target": "output_node"
+      }
+    ]
+  }
+}

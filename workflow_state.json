@@ -1,0 +1,56 @@
+{
+  "workflow_name": "TechBot Research & Documentation Studio",
+  "created_at": "2026-02-08T00:00:00Z",
+  "agents": {
+    "research_coordinator": {
+      "agent_id": "69883e4889344c837456bfb4",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "status": "active",
+      "managed_agents": [
+        "69883dff89344c837456bfb2",
+        "69883e0e4468b1346d159058",
+        "69883e2d89344c837456bfb3"
+      ]
+    },
+    "tech_discovery_agent": {
+      "agent_id": "69883dff89344c837456bfb2",
+      "name": "Tech Discovery Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "status": "active",
+      "manager": "69883e4889344c837456bfb4"
+    },
+    "test_analysis_agent": {
+      "agent_id": "69883e0e4468b1346d159058",
+      "name": "Test Analysis Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "status": "active",
+      "manager": "69883e4889344c837456bfb4"
+    },
+    "documentation_generator": {
+      "agent_id": "69883e2d89344c837456bfb3",
+      "name": "Documentation Generator",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "status": "active",
+      "manager": "69883e4889344c837456bfb4"
+    }
+  },
+  "workflow_status": "ready",
+  "total_agents": 4
+}

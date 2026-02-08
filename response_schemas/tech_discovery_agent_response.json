@@ -1,0 +1,148 @@
+{
+  "agent_name": "Tech Discovery Agent",
+  "agent_id": "69883dff89344c837456bfb2",
+  "agent_purpose": "technology_research",
+  "description": "Searches the web for latest bots, AI tools, and emerging technologies, gathering release notes, features, and official documentation links",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "tools_discovered": [
+        {
+          "name": "string",
+          "category": "string",
+          "features": [
+            "string"
+          ],
+          "release_notes": "string",
+          "documentation_links": [
+            "string"
+          ],
+          "release_date": "string",
+          "key_highlights": [
+            "string"
+          ]
+        }
+      ],
+      "search_summary": "string",
+      "total_tools_found": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "tools_discovered": [
+        {
+          "name": "GitHub Copilot",
+          "category": "Code Assistance",
+          "features": [
+            "AI-powered code suggestions",
+            "Contextual code comprehension",
+            "Support for multiple programming languages",
+            "Test generation capabilities"
+          ],
+          "release_notes": "GitHub Copilot has been updated to improve context understanding for larger codebases and increased support for specific frameworks.",
+          "documentation_links": [
+            "https://docs.github.com/en/copilot",
+            "https://github.com/features/copilot"
+          ],
+          "release_date": "2023-09-15",
+          "key_highlights": [
+            "Enhanced AI algorithms for more accurate code suggestions.",
+            "New settings for personalized coding styles.",
+            "Improved collaboration features in team environments."
+          ]
+        },
+        {
+          "name": "Claude Code CLI",
+          "category": "Development Tools",
+          "features": [
+            "Command-line interface for programming assistance",
+            "Code generation and refactoring capabilities",
+            "Integration with cloud-based development environments",
+            "Built-in debugging tools"
+          ],
+          "release_notes": "Claude Code CLI now includes improved natural language processing for command parsing and better integration with popular IDEs.",
+          "documentation_links": [
+            "https://claude.ai/code_cli/docs",
+            "https://github.com/claude-ai/cli"
+          ],
+          "release_date": "2023-10-01",
+          "key_highlights": [
+            "Significant performance enhancements with faster command execution.",
+            "Improved user interface for command suggestions.",
+            "Enhanced compatibility with third-party integrations."
+          ]
+        }
+      ],
+      "search_summary": "The latest updates for GitHub Copilot and Claude Code CLI highlight enhanced features aimed at improving user experience and developer productivity.",
+      "total_tools_found": 2
+    },
+    "metadata": {
+      "agent_name": "Tech Discovery Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T07:45:24.983737",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "tools_discovered": [
+        {
+          "name": "GitHub Copilot",
+          "category": "Code Assistance",
+          "features": [
+            "AI-powered code suggestions",
+            "Contextual code comprehension",
+            "Support for multiple programming languages",
+            "Test generation capabilities"
+          ],
+          "release_notes": "GitHub Copilot has been updated to improve context understanding for larger codebases and increased support for specific frameworks.",
+          "documentation_links": [
+            "https://docs.github.com/en/copilot",
+            "https://github.com/features/copilot"
+          ],
+          "release_date": "2023-09-15",
+          "key_highlights": [
+            "Enhanced AI algorithms for more accurate code suggestions.",
+            "New settings for personalized coding styles.",
+            "Improved collaboration features in team environments."
+          ]
+        },
+        {
+          "name": "Claude Code CLI",
+          "category": "Development Tools",
+          "features": [
+            "Command-line interface for programming assistance",
+            "Code generation and refactoring capabilities",
+            "Integration with cloud-based development environments",
+            "Built-in debugging tools"
+          ],
+          "release_notes": "Claude Code CLI now includes improved natural language processing for command parsing and better integration with popular IDEs.",
+          "documentation_links": [
+            "https://claude.ai/code_cli/docs",
+            "https://github.com/claude-ai/cli"
+          ],
+          "release_date": "2023-10-01",
+          "key_highlights": [
+            "Significant performance enhancements with faster command execution.",
+            "Improved user interface for command suggestions.",
+            "Enhanced compatibility with third-party integrations."
+          ]
+        }
+      ],
+      "search_summary": "The latest updates for GitHub Copilot and Claude Code CLI highlight enhanced features aimed at improving user experience and developer productivity.",
+      "total_tools_found": 2
+    },
+    "metadata": {
+      "agent_name": "Tech Discovery Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,73 @@
+{
+  "agent_name": "Documentation Generator",
+  "agent_id": "69883e2d89344c837456bfb3",
+  "test_message": "Create a YouTube description document for a video about new AI coding tools with links and resources",
+  "expected_purpose": "documentation",
+  "timestamp": "2026-02-08T07:46:55.788544",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "youtube_description": "\ud83d\ude80 Discover the Latest AI Coding Tools \u2013 Research, Tests, & Resources\n\nIn this video, we explore the newest AI-powered coding tools transforming the world of software development! From code generation to debugging assistants, learn how these technologies can supercharge your workflow. We've compiled research findings, test results, and hands-on analysis to help you choose the best solutions for your projects.\n\nChapters:\n[00:00] Introduction\n[00:45] Overview of AI Coding Tools\n[02:30] Research Findings & Key Innovations\n[05:15] Live Demonstration & Test Results\n[10:00] How AI Tools Integrate into Development\n[12:30] Pros, Cons, and Use Cases\n[15:00] Resources & Documentation\n[16:30] Final Thoughts & Recommendations\n\n\ud83d\udd17 Resources & Documentation\n\u2022 Comprehensive comparison chart: https://example.com/ai-coding-tools-chart\n\u2022 GitHub Copilot documentation: https://docs.github.com/en/copilot\n\u2022 Amazon CodeWhisperer overview: https://aws.amazon.com/codewhisperer/\n\u2022 Tabnine AI docs: https://www.tabnine.com/docs\n\u2022 OpenAI Codex API Reference: https://platform.openai.com/docs/guides/code\n\n\ud83d\udccc Don't forget to like, subscribe, and hit the bell for updates on the latest in AI and software development!\n\nConnect with us:\nTwitter: https://twitter.com/yourchannel\nLinkedIn: https://linkedin.com/company/yourchannel\nEmail: contact@yourdomain.com\n\n#AICoding #AIDevelopment #CodeGeneration #SoftwareEngineering #AITools",
+      "sections": {
+        "overview": "This video covers the newest AI coding tools on the market, showcasing hands-on demonstrations, research discoveries, and test results to help developers decide which tools best suit their workflows.",
+        "tools_covered": [
+          "GitHub Copilot",
+          "Amazon CodeWhisperer",
+          "Tabnine",
+          "OpenAI Codex"
+        ],
+        "resources": [
+          {
+            "title": "Comprehensive Comparison Chart",
+            "url": "https://example.com/ai-coding-tools-chart",
+            "description": "A detailed side-by-side feature and pricing comparison of leading AI coding assistants."
+          },
+          {
+            "title": "GitHub Copilot Documentation",
+            "url": "https://docs.github.com/en/copilot",
+            "description": "Complete user guide and API documentation for GitHub Copilot."
+          },
+          {
+            "title": "Amazon CodeWhisperer Overview",
+            "url": "https://aws.amazon.com/codewhisperer/",
+            "description": "Official resource page for Amazon's AI coding assistant."
+          },
+          {
+            "title": "Tabnine AI Documentation",
+            "url": "https://www.tabnine.com/docs",
+            "description": "Getting started instructions and FAQs for Tabnine's AI code completion."
+          },
+          {
+            "title": "OpenAI Codex API Reference",
+            "url": "https://platform.openai.com/docs/guides/code",
+            "description": "Developer reference for integrating and using the OpenAI Codex API."
+          }
+        ],
+        "timestamp_placeholders": [
+          "[00:00] Introduction",
+          "[00:45] Overview of AI Coding Tools",
+          "[02:30] Research Findings & Key Innovations",
+          "[05:15] Live Demonstration & Test Results",
+          "[10:00] How AI Tools Integrate into Development",
+          "[12:30] Pros, Cons, and Use Cases",
+          "[15:00] Resources & Documentation",
+          "[16:30] Final Thoughts & Recommendations"
+        ],
+        "social_links": [
+          "https://twitter.com/yourchannel",
+          "https://linkedin.com/company/yourchannel",
+          "mailto:contact@yourdomain.com"
+        ]
+      },
+      "word_count": 322,
+      "character_count": 2114
+    },
+    "metadata": {
+      "agent_name": "Documentation Generator",
+      "timestamp": "2024-06-22T17:36:10Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"youtube_description\": \"\ud83d\ude80 Discover the Latest AI Coding Tools \u2013 Research, Tests, & Resources\\n\\nIn this video, we explore the newest AI-powered coding tools transforming the world of software development! From code generation to debugging assistants, learn how these technologies can supercharge your workflow. We've compiled research findings, test results, and hands-on analysis to help you choose the best solutions for your projects.\\n\\nChapters:\\n[00:00] Introduction\\n[00:45] Overview of AI Coding Tools\\n[02:30] Research Findings & Key Innovations\\n[05:15] Live Demonstration & Test Results\\n[10:00] How AI Tools Integrate into Development\\n[12:30] Pros, Cons, and Use Cases\\n[15:00] Resources & Documentation\\n[16:30] Final Thoughts & Recommendations\\n\\n\ud83d\udd17 Resources & Documentation\\n\u2022 Comprehensive comparison chart: https://example.com/ai-coding-tools-chart\\n\u2022 GitHub Copilot documentation: https://docs.github.com/en/copilot\\n\u2022 Amazon CodeWhisperer overview: https://aws.amazon.com/codewhisperer/\\n\u2022 Tabnine AI docs: https://www.tabnine.com/docs\\n\u2022 OpenAI Codex API Reference: https://platform.openai.com/docs/guides/code\\n\\n\ud83d\udccc Don't forget to like, subscribe, and hit the bell for updates on the latest in AI and software development!\\n\\nConnect with us:\\nTwitter: https://twitter.com/yourchannel\\nLinkedIn: https://linkedin.com/company/yourchannel\\nEmail: contact@yourdomain.com\\n\\n#AICoding #AIDevelopment #CodeGeneration #SoftwareEngineering #AITools\",\n    \"sections\": {\n      \"overview\": \"This video covers the newest AI coding tools on the market, showcasing hands-on demonstrations, research discoveries, and test results to help developers decide which tools best suit their workflows.\",\n      \"tools_covered\": [\n        \"GitHub Copilot\",\n        \"Amazon CodeWhisperer\",\n        \"Tabnine\",\n        \"OpenAI Codex\"\n      ],\n      \"resources\": [\n        {\n          \"title\": \"Comprehensive Comparison Chart\",\n          \"url\": \"https://example.com/ai-coding-tools-chart\",\n          \"description\": \"A detailed side-by-side feature and pricing comparison of leading AI coding assistants.\"\n        },\n        {\n          \"title\": \"GitHub Copilot Documentation\",\n          \"url\": \"https://docs.github.com/en/copilot\",\n          \"description\": \"Complete user guide and API documentation for GitHub Copilot.\"\n        },\n        {\n          \"title\": \"Amazon CodeWhisperer Overview\",\n          \"url\": \"https://aws.amazon.com/codewhisperer/\",\n          \"description\": \"Official resource page for Amazon's AI coding assistant.\"\n        },\n        {\n          \"title\": \"Tabnine AI Documentation\",\n          \"url\": \"https://www.tabnine.com/docs\",\n          \"description\": \"Getting started instructions and FAQs for Tabnine's AI code completion.\"\n        },\n        {\n          \"title\": \"OpenAI Codex API Reference\",\n          \"url\": \"https://platform.openai.com/docs/guides/code\",\n          \"description\": \"Developer reference for integrating and using the OpenAI Codex API.\"\n        }\n      ],\n      \"timestamp_placeholders\": [\n        \"[00:00] Introduction\",\n        \"[00:45] Overview of AI Coding Tools\",\n        \"[02:30] Research Findings & Key Innovations\",\n        \"[05:15] Live Demonstration & Test Results\",\n        \"[10:00] How AI Tools Integrate into Development\",\n        \"[12:30] Pros, Cons, and Use Cases\",\n        \"[15:00] Resources & Documentation\",\n        \"[16:30] Final Thoughts & Recommendations\"\n      ],\n      \"social_links\": [\n        \"https://twitter.com/yourchannel\",\n        \"https://linkedin.com/company/yourchannel\",\n        \"mailto:contact@yourdomain.com\"\n      ]\n    },\n    \"word_count\": 322,\n    \"character_count\": 2114\n  },\n  \"metadata\": {\n    \"agent_name\": \"Documentation Generator\",\n    \"timestamp\": \"2024-06-22T17:36:10Z\"\n  }\n}"
+}
